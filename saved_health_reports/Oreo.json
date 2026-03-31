@@ -1,0 +1,79 @@
+{
+    "ingredients_analysis": [
+        {
+            "ingredient": "Refined Wheat Flour (Maida)",
+            "uses": "Main structural component in baked goods.",
+            "side_effects": "High glycemic index, can lead to blood sugar spikes and contribute to weight gain and metabolic diseases with regular consumption.",
+            "max_dosage": "Limit refined grain intake to less than 50g/day."
+        },
+        {
+            "ingredient": "Sugar",
+            "uses": "Provides sweetness and improves texture.",
+            "side_effects": "Excessive intake contributes to obesity, type 2 diabetes, heart disease, and dental issues.",
+            "max_dosage": "Less than 25g/day of added sugars."
+        },
+        {
+            "ingredient": "Fractionated Fat",
+            "uses": "Provides texture, mouthfeel, and shelf life.",
+            "side_effects": "Often high in saturated fat, which can elevate LDL cholesterol and increase heart disease risk.",
+            "max_dosage": "Saturated fat intake should be less than 22g/day."
+        },
+        {
+            "ingredient": "Palmolein",
+            "uses": "A common vegetable oil used for texture and shelf stability.",
+            "side_effects": "High in saturated fat, which can raise LDL cholesterol and contribute to heart disease.",
+            "max_dosage": "Saturated fat intake should be less than 22g/day."
+        },
+        {
+            "ingredient": "Invert Sugar",
+            "uses": "Sweetener that keeps products moist and prevents crystallization.",
+            "side_effects": "Similar to regular sugar, contributes to high blood sugar and related metabolic problems.",
+            "max_dosage": "Included in total added sugars, limit to less than 25g/day."
+        },
+        {
+            "ingredient": "Cocoa Solids",
+            "uses": "Provides chocolate flavor and color.",
+            "side_effects": "Generally safe in small amounts; very high intake might cause mild stimulant effects due to caffeine.",
+            "max_dosage": "Generally safe at 2% concentration; no specific max dosage."
+        },
+        {
+            "ingredient": "Leavening Agents (500(ii), 503(ii))",
+            "uses": "Helps the biscuit rise and achieve a light texture.",
+            "side_effects": "Generally safe at food levels; excessive intake of sodium bicarbonate can disrupt electrolyte balance.",
+            "max_dosage": "Considered safe for typical food consumption; no specific max dosage."
+        },
+        {
+            "ingredient": "Starch",
+            "uses": "Acts as a thickener and texturizer.",
+            "side_effects": "Refined starches can contribute to rapid blood sugar increases.",
+            "max_dosage": "Limit as part of overall refined carbohydrate intake."
+        },
+        {
+            "ingredient": "Iodised Salt",
+            "uses": "Enhances flavor and provides iodine.",
+            "side_effects": "High intake of sodium can lead to high blood pressure, increasing the risk of heart disease and stroke.",
+            "max_dosage": "Less than 2000mg/day of sodium."
+        },
+        {
+            "ingredient": "Emulsifier (322)",
+            "uses": "Stabilizes ingredients, improving texture and shelf life (likely soy lecithin).",
+            "side_effects": "Generally safe; individuals with soy allergies should be cautious if soy-derived.",
+            "max_dosage": "Generally safe for typical food additive use; no specific max dosage."
+        },
+        {
+            "ingredient": "Nature Identical Flavouring Substances",
+            "uses": "Provides specific flavors to the product.",
+            "side_effects": "Generally recognized as safe; rare sensitivities may occur in some individuals.",
+            "max_dosage": "Generally safe for food use; no specific max dosage."
+        }
+    ],
+    "macros": {
+        "good_carbs": 33.2,
+        "bad_carbs": 38.7,
+        "fats": 19.6,
+        "protein": 5.2
+    },
+    "health_score": 25,
+    "safe_weekly_consumption": 2,
+    "product_name": "Oreo"
+}
