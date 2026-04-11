@@ -9,6 +9,9 @@ python-multipart
 langchain==1.2.13
 langchain-core==1.2.20
 langchain-google-genai==4.2.1
+langchain-openai==1.1.12
+langgraph==1.1.3
+openai==2.30.0
 pillow==12.1.1
 pydantic==2.12.5
 python-dotenv
