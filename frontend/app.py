@@ -3,6 +3,13 @@ import pandas as pd
 import plotly.express as px
 import os
 import json
+import sys
+
+# Ensure Python can find the root directory to import 'backend'
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if BASE_DIR not in sys.path:
+    sys.path.append(BASE_DIR)
+
 from backend.main import get_health_analysis
 from backend.models import get_gemini_models, get_openai_models
 
