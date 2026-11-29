@@ -1,6 +1,6 @@
 # WhatsInit: AI Health & Nutrition Analyzer 🍏🍔
 
-**WhatsInit** is an intelligent, streamlined AI health application that takes the guesswork out of understanding what goes into your body. By leveraging the advanced multimodal vision capabilities of Google's Gemini 1.5 Professional model alongside Langchain, it analyzes the exact nutritional labels and ingredient blocks of any food product to generate a comprehensive, personalized health report. 
+**WhatsInit** is an intelligent, streamlined AI health application that takes the guesswork out of understanding what goes into your body. By leveraging the advanced multimodal vision capabilities of AI, it analyzes the exact nutritional labels and ingredient blocks of any food product to generate a comprehensive, personalized health report. 
 
 Whether you're trying to count your macros, avoid specific harmful ingredients, or simply want to know how healthy a snack really is, **WhatsInit** acts as your personal dietitian right inside your browser!
 

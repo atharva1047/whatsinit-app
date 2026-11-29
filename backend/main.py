@@ -1,13 +1,22 @@
 import os
 import json
 import base64
-from fastapi import FastAPI, UploadFile, File, HTTPException
+from typing import Optional
+from fastapi import FastAPI, UploadFile, File, Form, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 
 from langchain_core.messages import HumanMessage
 from langchain_google_genai import ChatGoogleGenerativeAI
 from langchain_openai import ChatOpenAI
 import streamlit as st
+
+from backend.agenthub import (
+    get_agenthub_auth_url,
+    exchange_token_with_agenthub,
+    get_health_analysis_via_agenthub,
+)
+from utils.logger import logger
+from utils.helpers import write_to_file
 
 app = FastAPI(title="WhatsInit API")
 
@@ -63,28 +72,90 @@ def get_health_analysis(ing_bytes: bytes, nut_bytes: bytes, provider: str = "Goo
             parsed_json["product_name"] = product_name
             
             file_path = os.path.join(reports_dir, f"{product_name}.json")
-            with open(file_path, "w") as f:
-                json.dump(parsed_json, f, indent=4)
+            write_to_file(file_path=file_path, content=parsed_json)
                 
         return parsed_json
     except Exception as e:
         raise Exception(f"Failed to process analysis from Gemini: {str(e)} - Raw output: {content if 'content' in locals() else 'None'}")
 
+@app.get("/api/auth-url")
+async def auth_url_endpoint(redirect_uri: Optional[str] = None):
+    """
+    Returns the AgentHub OAuth authorization redirect URL.
+    """
+    return {"auth_url": get_agenthub_auth_url(redirect_uri)}
+
+@app.post("/api/auth-error")
+async def auth_error_endpoint(error: str):
+    """
+    Logs AgentHub authorization errors on the backend.
+    """
+    logger.error(f"AgentHub authorization error received: {error}")
+    return {"status": "logged"}
+
+@app.post("/api/exchange-token")
+async def exchange_token_endpoint(auth_code: str, redirect_uri: Optional[str] = None):
+    """
+    Exchanges temporary auth code with AgentHub.
+    """
+    try:
+        return exchange_token_with_agenthub(auth_code, redirect_uri)
+    except Exception as e:
+        logger.error(f"AgentHub Authentication Failed: {str(e)}")
+        raise HTTPException(status_code=400, detail=str(e))
+
+@app.post("/api/analyze-agenthub")
+async def analyze_via_agenthub_endpoint(
+    ingredients_img: UploadFile = File(...),
+    nutrition_img: UploadFile = File(...),
+    service_name: str = Form(...),
+    access_token: str = Form(...),
+    product_name: Optional[str] = Form(None),
+):
+    """
+    Proxies health analysis through AgentHub Gateway.
+    """
+    try:
+        ing_bytes = await ingredients_img.read()
+        nut_bytes = await nutrition_img.read()
+        return get_health_analysis_via_agenthub(
+            ing_bytes=ing_bytes,
+            nut_bytes=nut_bytes,
+            service_name=service_name,
+            access_token=access_token,
+            product_name=product_name or None,
+        )
+    except Exception as e:
+        logger.error(f"AgentHub analysis failed: {str(e)}")
+        raise HTTPException(status_code=500, detail=str(e))
+
 @app.post("/analyze")
 async def analyze_product(
     ingredients_img: UploadFile = File(...),
-    nutrition_img: UploadFile = File(...)
+    nutrition_img: UploadFile = File(...),
+    provider: str = Form("Google-gemini"),
+    model_name: Optional[str] = Form(None),
+    api_key: Optional[str] = Form(None),
+    product_name: Optional[str] = Form(None),
 ):
     try:
         ing_bytes = await ingredients_img.read()
         nut_bytes = await nutrition_img.read()
         
-        analysis_result = get_gemini_analysis(ing_bytes, nut_bytes)
+        analysis_result = get_health_analysis(
+            ing_bytes,
+            nut_bytes,
+            provider=provider,
+            model_name=model_name or None,
+            api_key=api_key or None,
+            product_name=product_name or None,
+        )
         return analysis_result
     except Exception as e:
-        print(f"Error in /analyze: {str(e)}")
+        logger.error(f"Error in /analyze: {str(e)}")
         raise HTTPException(status_code=500, detail=str(e))
 
 if __name__ == "__main__":
     import uvicorn
     uvicorn.run(app, host="0.0.0.0", port=8000)
+

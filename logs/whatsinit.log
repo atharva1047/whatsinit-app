@@ -1,0 +1,46 @@
+2026-11-29 15:13:03 | INFO | <string>:1 | Logger verification test
+2026-11-29 15:20:36 | INFO | app.py:61 | Generated AgentHub Sign-In URL: http://localhost:4200/oauth/authorize?agentId=9498c374-9588-469d-a24c-70fd15178cc0&redirectUri=http%3A%2F%2Flocalhost%3A8501%2F
+2026-11-29 15:21:05 | INFO | app.py:37 | AgentHub OAuth callback received. Input to exchange_token_with_agenthub: auth_code=lqsWyNrTmV03-H_uu1muLWoAzqnA2T3WGKC2cs_pXEs
+2026-11-29 15:21:08 | INFO | app.py:39 | Output received from exchange_token_with_agenthub: {'access_token': '66186326-57ea-48e9-9d3c-7cd2ebd589cd.ah_sec_WVa8JrQWbNdJsWv1sSvtnrnwXsjS7ndMJvNcQkpdAr0', 'service_names': ['OpenAI', 'Gemini', 'Grok', 'Anthropic']}
+2026-11-29 15:21:08 | INFO | app.py:43 | Input to fetch_user_details_from_agenthub: access_token=66186326-57ea-48e9-9d3c-7cd2ebd589cd.ah_sec_WVa8JrQWbNdJsWv1sSvtnrnwXsjS7ndMJvNcQkpdAr0
+2026-11-29 15:21:08 | INFO | app.py:45 | Output received from fetch_user_details_from_agenthub: {'user_id': '66186326', 'raw_token': '66186326-57ea-48e9-9d3c-7cd2ebd589cd.ah_sec_WVa8JrQWbNdJsWv1sSvtnrnwXsjS7ndMJvNcQkpdAr0'}
+2026-11-29 15:21:08 | INFO | app.py:68 | User info from AgentHub: {'user_id': '66186326', 'raw_token': '66186326-57ea-48e9-9d3c-7cd2ebd589cd.ah_sec_WVa8JrQWbNdJsWv1sSvtnrnwXsjS7ndMJvNcQkpdAr0'}
+2026-11-29 15:26:19 | INFO | app.py:61 | Generated AgentHub Sign-In URL: http://localhost:4200/oauth/authorize?agentId=9498c374-9588-469d-a24c-70fd15178cc0&redirectUri=http%3A%2F%2Flocalhost%3A8501%2F
+2026-11-29 15:26:43 | INFO | app.py:37 | AgentHub OAuth callback received. Input to exchange_token_with_agenthub: auth_code=Z7NTKscUyrave9Xi1IQSzZj9rt2DxZ6Bc1clI2nyMGY
+2026-11-29 15:26:46 | INFO | app.py:39 | Output received from exchange_token_with_agenthub: {'access_token': '66186326-57ea-48e9-9d3c-7cd2ebd589cd.ah_sec_WVa8JrQWbNdJsWv1sSvtnrnwXsjS7ndMJvNcQkpdAr0', 'service_names': ['OpenAI', 'Gemini', 'Grok', 'Anthropic']}
+2026-11-29 15:26:46 | INFO | app.py:43 | Input to fetch_user_details_from_agenthub: access_token=66186326-57ea-48e9-9d3c-7cd2ebd589cd.ah_sec_WVa8JrQWbNdJsWv1sSvtnrnwXsjS7ndMJvNcQkpdAr0
+2026-11-29 15:26:47 | INFO | app.py:45 | Output received from fetch_user_details_from_agenthub: {'first_name': '', 'last_name': '', 'email': '', 'user_id': '66186326', 'raw_token': '66186326-57ea-48e9-9d3c-7cd2ebd589cd.ah_sec_WVa8JrQWbNdJsWv1sSvtnrnwXsjS7ndMJvNcQkpdAr0'}
+2026-11-29 15:26:47 | INFO | app.py:68 | User info from AgentHub: {'first_name': '', 'last_name': '', 'email': '', 'user_id': '66186326', 'raw_token': '66186326-57ea-48e9-9d3c-7cd2ebd589cd.ah_sec_WVa8JrQWbNdJsWv1sSvtnrnwXsjS7ndMJvNcQkpdAr0'}
+2026-11-29 15:28:35 | INFO | app.py:61 | Generated AgentHub Sign-In URL: http://localhost:4200/oauth/authorize?agentId=9498c374-9588-469d-a24c-70fd15178cc0&redirectUri=http%3A%2F%2Flocalhost%3A8501%2F
+2026-11-29 15:28:54 | INFO | app.py:37 | AgentHub OAuth callback received. Input to exchange_token_with_agenthub: auth_code=j7FNj1c9UsIPgoPx6Orkmln_pReZSF1eICfNcjF4H4Y
+2026-11-29 15:28:57 | INFO | app.py:39 | Output received from exchange_token_with_agenthub: {'access_token': '66186326-57ea-48e9-9d3c-7cd2ebd589cd.ah_sec_WVa8JrQWbNdJsWv1sSvtnrnwXsjS7ndMJvNcQkpdAr0', 'service_names': ['OpenAI', 'Gemini', 'Grok', 'Anthropic']}
+2026-11-29 15:28:57 | INFO | app.py:43 | Input to fetch_user_details_from_agenthub: access_token=66186326-57ea-48e9-9d3c-7cd2ebd589cd.ah_sec_WVa8JrQWbNdJsWv1sSvtnrnwXsjS7ndMJvNcQkpdAr0
+2026-11-29 15:28:58 | INFO | app.py:45 | Output received from fetch_user_details_from_agenthub: {'user_id': '66186326', 'raw_token': '66186326-57ea-48e9-9d3c-7cd2ebd589cd.ah_sec_WVa8JrQWbNdJsWv1sSvtnrnwXsjS7ndMJvNcQkpdAr0'}
+2026-11-29 15:28:58 | INFO | app.py:68 | User info from AgentHub: {'user_id': '66186326', 'raw_token': '66186326-57ea-48e9-9d3c-7cd2ebd589cd.ah_sec_WVa8JrQWbNdJsWv1sSvtnrnwXsjS7ndMJvNcQkpdAr0'}
+2026-11-29 16:02:04 | INFO | app.py:59 | Generated AgentHub Sign-In URL: http://localhost:4200/oauth/authorize?agentId=9498c374-9588-469d-a24c-70fd15178cc0&redirectUri=http%3A%2F%2Flocalhost%3A8501%2F
+2026-11-29 16:02:18 | INFO | app.py:59 | Generated AgentHub Sign-In URL: http://localhost:4200/oauth/authorize?agentId=9498c374-9588-469d-a24c-70fd15178cc0&redirectUri=http%3A%2F%2Flocalhost%3A8501%2F
+2026-11-29 16:02:41 | INFO | app.py:36 | AgentHub OAuth callback received. Input to exchange_token_with_agenthub: auth_code=gEFFac94SASUQQQ67suWPw4NiJk7zDD3YElcjTywsy8
+2026-11-29 16:02:44 | INFO | app.py:38 | Output received from exchange_token_with_agenthub: {'access_token': '66186326-57ea-48e9-9d3c-7cd2ebd589cd.ah_sec_WVa8JrQWbNdJsWv1sSvtnrnwXsjS7ndMJvNcQkpdAr0', 'service_names': ['OpenAI', 'Gemini', 'Grok', 'Anthropic']}
+2026-11-29 16:02:44 | ERROR | app.py:48 | AgentHub Authentication Failed: 'user'
+2026-11-29 16:02:44 | INFO | app.py:66 | User info from AgentHub: {}
+2026-11-29 16:11:11 | INFO | agenthub.py:29 | Generated AgentHub Sign-In URL: http://localhost:4200/oauth/authorize?agentId=9498c374-9588-469d-a24c-70fd15178cc0&redirectUri=http%3A%2F%2Flocalhost%3A8501%2F
+2026-11-29 16:12:04 | INFO | agenthub.py:46 | input to exchange_token_with_agenthub: hhrOwAzjpwoVnegxa44InD-KlIpbKDIM6MRfNP9o1QE
+2026-11-29 16:12:07 | INFO | agenthub.py:64 | Output received from exchange_token_with_agenthub: {'service_names': ['OpenAI', 'Gemini', 'Grok', 'Anthropic'], 'access_token': '66186326-57ea-48e9-9d3c-7cd2ebd589cd.ah_sec_WVa8JrQWbNdJsWv1sSvtnrnwXsjS7ndMJvNcQkpdAr0', 'user': {'id': '66186326-57ea-48e9-9d3c-7cd2ebd589cd', 'firstName': 'agenthub', 'lastName': 'pro', 'avatarUrl': None, 'email': 'assassinpro00007@gmail.com'}}
+2026-11-29 16:12:07 | ERROR | app.py:46 | AgentHub Authentication Failed: 'user'
+2026-11-29 16:21:16 | INFO | agenthub.py:46 | input to exchange_token_with_agenthub: code-1
+2026-11-29 16:21:16 | INFO | agenthub.py:64 | Output received from exchange_token_with_agenthub: {'service_names': ['OpenAI', 'Gemini'], 'access_token': 'tok-123', 'user': {'id': '66186326', 'firstName': 'agenthub', 'lastName': 'pro', 'avatarUrl': None, 'email': 'a@b.com'}}
+2026-11-29 17:16:36 | INFO | agenthub.py:29 | Generated AgentHub Sign-In URL: http://localhost:4200/oauth/authorize?agentId=9498c374-9588-469d-a24c-70fd15178cc0&redirectUri=http%3A%2F%2Flocalhost%3A8501%2F
+2026-11-29 17:16:36 | ERROR | main.py:93 | AgentHub authorization error received: access_denied
+2026-11-29 17:16:36 | INFO | agenthub.py:46 | input to exchange_token_with_agenthub: code-1
+2026-11-29 17:16:36 | INFO | agenthub.py:64 | Output received from exchange_token_with_agenthub: {'service_names': ['OpenAI', 'Gemini'], 'access_token': 'tok-123', 'user': {'id': '66186326', 'firstName': 'agenthub', 'lastName': 'pro', 'avatarUrl': None, 'email': 'a@b.com'}}
+2026-11-29 17:17:29 | ERROR | main.py:129 | AgentHub analysis failed: gw boom
+2026-11-29 17:17:29 | ERROR | main.py:104 | AgentHub Authentication Failed: bad code
+2026-11-29 17:18:35 | INFO | agenthub.py:29 | Generated AgentHub Sign-In URL: http://localhost:4200/oauth/authorize?agentId=9498c374-9588-469d-a24c-70fd15178cc0&redirectUri=http%3A%2F%2Flocalhost%3A8501%2F
+2026-11-29 17:18:35 | ERROR | main.py:93 | AgentHub authorization error received: test_err
+2026-11-29 17:21:40 | INFO | agenthub.py:29 | Generated AgentHub Sign-In URL: http://localhost:4200/oauth/authorize?agentId=9498c374-9588-469d-a24c-70fd15178cc0&redirectUri=http%3A%2F%2Flocalhost%3A8501%2F
+2026-11-29 17:22:11 | INFO | agenthub.py:29 | Generated AgentHub Sign-In URL: http://localhost:4200/oauth/authorize?agentId=9498c374-9588-469d-a24c-70fd15178cc0&redirectUri=http%3A%2F%2Flocalhost%3A8501%2F
+2026-11-29 17:22:38 | INFO | agenthub.py:46 | input to exchange_token_with_agenthub: fMABCJOwlcwP_vV3PuxhY2B4aseNF9Dxb6GoDIyAPoA
+2026-11-29 17:22:41 | INFO | agenthub.py:64 | Output received from exchange_token_with_agenthub: {'service_names': ['OpenAI', 'Gemini', 'Grok', 'Anthropic'], 'access_token': '66186326-57ea-48e9-9d3c-7cd2ebd589cd.ah_sec_WVa8JrQWbNdJsWv1sSvtnrnwXsjS7ndMJvNcQkpdAr0', 'user': {'id': '66186326-57ea-48e9-9d3c-7cd2ebd589cd', 'firstName': 'agenthub', 'lastName': 'pro', 'avatarUrl': None, 'email': 'assassinpro00007@gmail.com'}}
+2026-11-29 17:59:11 | INFO | agenthub.py:31 | Generated AgentHub Sign-In URL: http://localhost:4200/oauth/authorize?agentId=9498c374-9588-469d-a24c-70fd15178cc0&redirectUri=http%3A%2F%2Flocalhost%3A8501%2F
+2026-11-29 18:00:01 | INFO | agenthub.py:48 | input to exchange_token_with_agenthub: ZviLd8HPfHgF3dyPPA00TEFxrDN5S6lXWuu1IIZQHX8
+2026-11-29 18:00:05 | INFO | agenthub.py:66 | Output received from exchange_token_with_agenthub: {'service_names': ['OpenAI', 'Gemini', 'Grok', 'Anthropic'], 'access_token': '66186326-57ea-48e9-9d3c-7cd2ebd589cd.ah_sec_WVa8JrQWbNdJsWv1sSvtnrnwXsjS7ndMJvNcQkpdAr0', 'user': {'id': '66186326-57ea-48e9-9d3c-7cd2ebd589cd', 'firstName': 'agenthub', 'lastName': 'pro', 'avatarUrl': None, 'email': 'assassinpro00007@gmail.com'}}

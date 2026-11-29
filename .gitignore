@@ -8,3 +8,5 @@ plan.txt
 prompts.py
 .streamlit
 api_output.*
+sample_images
+sample_output
